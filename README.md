@@ -1,21 +1,12 @@
-# サルでもわかる金融 — スターター（Next.js + Tailwind）
+# サルでもわかる金融 — プロ版スターター（Next.js + Tailwind）
+- 洗練デザイン（青のブランドカラー）
+- About / 免責 / ニュースレター / 2本の記事つき
 
-コード不要で公開できます（Vercel推奨）。
-
-## 公開最短ルート（ブラウザだけ）
-1. このZIPを解凍して中身を用意
-2. GitHubで新しいリポジトリを作成 → フォルダ内の**中身**をアップロード（ドラッグ＆ドロップ）
-3. Vercelにログイン → New Project → GitHubからリポジトリを選択 → Deploy
-4. 数分でURLが発行されます（https://xxxxx.vercel.app）
+## 公開（Vercel）
+1. ZIPを解凍 → 中身をGitHubへアップ（フォルダ直下に `app/`, `package.json` …が見える形）
+2. Vercelで New Project → Import from GitHub → Deploy
 
 ## 変更ポイント
-- サイト名や色：`app/page.tsx` / `tailwind.config.js`
-- 記事本文：`app/articles/intro/page.tsx`
-- トップのカードやニュース：`app/page.tsx` 内の配列
-
-## ローカルで試す（任意）
-```bash
-npm install
-npm run dev
-```
-http://localhost:3000 を開く
+- タイトルなど：`app/layout.tsx` / `app/page.tsx`
+- カラー：`tailwind.config.js` の `brand` を変更
+- 記事：`app/articles/*/page.tsx`
