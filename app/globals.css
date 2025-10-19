@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light dark; }
+html, body { height: 100%; }
+body { background: #ffffff; }
+@media (prefers-color-scheme: dark) {
+  body { background: #0b0f1a; }
+}
+/* Headings */
+.h1 { @apply text-2xl sm:text-3xl font-bold tracking-tight; }
+.h2 { @apply text-xl sm:text-2xl font-semibold; }
+.lead { @apply text-sm text-neutral-600 dark:text-neutral-300; }
+.badge { @apply inline-flex items-center rounded-full border px-2 py-0.5 text-xs font-medium; }
+.card { @apply rounded-2xl border shadow-sm bg-white/90 dark:bg-neutral-900/90; }
